@@ -1,0 +1,145 @@
+/**
+ * Gutenberg editor preview: block selectable, hover on cards, links do not navigate.
+ * Listing JS (Isotope, parallax) does not run here — use native CSS layouts.
+ */
+
+/* Fallback if isotope class is ever present without JS (editor SSR preview) */
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope .dinofolio-items-list {
+	display: grid !important;
+	grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+	column-count: unset !important;
+	gap: var(--dinofolio-gap);
+}
+
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope.dinofolio-layout-grid.dinofolio-columns-2 .dinofolio-items-list,
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope.dinofolio-layout-masonry.dinofolio-columns-2 .dinofolio-items-list {
+	grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope.dinofolio-layout-grid.dinofolio-columns-4 .dinofolio-items-list,
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope.dinofolio-layout-masonry.dinofolio-columns-4 .dinofolio-items-list {
+	grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope.dinofolio-layout-masonry .dinofolio-items-list {
+	display: block !important;
+	column-count: 3;
+	column-gap: var(--dinofolio-gap);
+	grid-template-columns: unset !important;
+}
+
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope.dinofolio-layout-masonry.dinofolio-columns-2 .dinofolio-items-list {
+	column-count: 2;
+}
+
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope.dinofolio-layout-masonry.dinofolio-columns-4 .dinofolio-items-list {
+	column-count: 4;
+}
+
+
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope .dinofolio-item {
+	width: auto !important;
+	margin-bottom: 0;
+}
+
+.dinofolio-listing--editor-preview.dinofolio-uses-isotope.dinofolio-layout-masonry .dinofolio-item {
+	margin-bottom: var(--dinofolio-gap);
+}
+
+.dinofolio-listing--editor-preview .dinofolio-parallax-target {
+	transform: none !important;
+	will-change: auto;
+}
+
+.dinofolio-listing--editor-preview a,
+.dinofolio-listing--editor-preview button,
+.dinofolio-listing--editor-preview .dinofolio-filter a.dinofolio-filter-link,
+.dinofolio-listing--editor-preview .dinofolio-pagination a {
+	pointer-events: none !important;
+	cursor: default !important;
+}
+
+.dinofolio-listing--editor-preview .dinofolio-item-gallery-carousel .dinofolio-carousel-nav {
+	pointer-events: auto !important;
+	cursor: pointer !important;
+}
+
+/* Gallery carousel preview without listing JS config */
+.dinofolio-listing--editor-preview .dinofolio-item-thumbnail--gallery .dinofolio-item-gallery-carousel,
+.dinofolio-listing--editor-preview .dinofolio-item-thumbnail--gallery .dinofolio-item-gallery-carousel-viewport {
+	width: 100%;
+	height: 100%;
+}
+
+.dinofolio-listing--editor-preview .dinofolio-item-thumbnail--gallery .dinofolio-item-gallery-carousel-viewport {
+	overflow: hidden;
+}
+
+.dinofolio-listing--editor-preview .dinofolio-item-thumbnail--gallery .dinofolio-item-gallery-slide {
+	position: relative;
+	overflow: hidden;
+}
+
+.dinofolio-listing--editor-preview .dinofolio-item-gallery-carousel:not([data-dinofolio-item-gallery-bound]) .dinofolio-item-gallery-slide:not(:first-child) {
+	display: none;
+}
+
+.dinofolio-listing--editor-preview .dinofolio-item-gallery-carousel:not([data-dinofolio-item-gallery-bound]) .dinofolio-item-gallery-slide:first-child {
+	flex: 0 0 100%;
+	width: 100%;
+	max-width: 100%;
+	min-width: 100%;
+}
+
+.dinofolio-listing--editor-preview.dinofolio-layout-grid .dinofolio-item-thumbnail--gallery .dinofolio-item-gallery-slide {
+	height: 100%;
+	aspect-ratio: auto;
+}
+
+.dinofolio-listing--editor-preview .dinofolio-view-all a {
+	pointer-events: none !important;
+	cursor: default !important;
+}
+
+/* Card hover still works inside the Disabled preview wrapper */
+.dinofolio-listing--editor-preview .dinofolio-item {
+	cursor: default;
+}
+
+.dinofolio-listing--editor-preview.dinofolio-layout-grid .dinofolio-item:not(.dinofolio-item--overlay):hover .dinofolio-item-image,
+.dinofolio-listing--editor-preview.dinofolio-layout-masonry .dinofolio-item:not(.dinofolio-item--overlay):hover .dinofolio-item-image {
+	transform: scale(1.04);
+}
+
+/* Overlay layout hover preview in the editor */
+.dinofolio-listing--editor-preview.dinofolio-style-overlay .dinofolio-item--overlay:hover .dinofolio-overlay-panel {
+	opacity: 1;
+	visibility: visible;
+	background: rgba(0, 0, 0, 0.48);
+}
+
+.dinofolio-listing--editor-preview.dinofolio-style-overlay .dinofolio-item--overlay:hover .dinofolio-overlay-action:nth-child(1),
+.dinofolio-listing--editor-preview.dinofolio-style-overlay .dinofolio-item--overlay:hover .dinofolio-overlay-action:nth-child(2),
+.dinofolio-listing--editor-preview.dinofolio-style-overlay .dinofolio-item--overlay:hover .dinofolio-overlay-action:nth-child(3),
+.dinofolio-listing--editor-preview.dinofolio-style-overlay .dinofolio-item--overlay:hover .dinofolio-overlay-caption {
+	opacity: 1;
+	transform: translateY(0) scale(1);
+}
+
+.dinofolio-listing--editor-preview.dinofolio-style-overlay .dinofolio-item--overlay:hover .dinofolio-overlay-card .dinofolio-item-image {
+	transform: scale(1.06);
+}
+
+/* No zoom icon in editor preview (lightbox is front-end only) */
+.dinofolio-listing--editor-preview .dinofolio-lightbox-zoom-icon {
+	display: none !important;
+}
+
+.dinofolio-listing--editor-preview .dinofolio-item:hover .dinofolio-item-title a {
+	color: var(--dinofolio-accent, #6f9c50);
+}
+
+.dinofolio-block-preview-error {
+	padding: 1rem;
+	color: #cc1818;
+}

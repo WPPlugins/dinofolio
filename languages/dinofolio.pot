@@ -1,0 +1,1707 @@
+# Copyright (C) 2026 WPDINO
+# This file is distributed under the same license as the DinoFolio package.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: DinoFolio 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dinofolio\n"
+"POT-Creation-Date: 2026-07-02 19:12+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: dinofolio\n"
+
+#: includes/admin/settings/class-dinofolio-field-renderer.php:493
+#: includes/admin/settings/class-dinofolio-field-renderer.php:535
+msgid "Select Image"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-field-renderer.php:494
+msgid "Use This Image"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-field-renderer.php:507
+msgid "Selected image"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-field-renderer.php:514
+msgid "Change"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-field-renderer.php:519
+#: includes/class-dinofolio-portfolio-meta-boxes.php:216
+#: includes/class-dinofolio-portfolio-meta-boxes.php:371
+#: includes/class-dinofolio-portfolio-meta-boxes.php:866
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-field-renderer.php:529
+msgid "No image selected"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:332
+msgid "Settings saved successfully!"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:346
+#: includes/admin/settings/class-dinofolio-settings-page.php:418
+#: includes/admin/settings/class-dinofolio-settings-page.php:443
+msgid "Settings have been reset to defaults."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:416
+msgid ""
+"Are you sure you want to reset all settings to defaults? This action cannot "
+"be undone."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:417
+msgid ""
+"Are you sure you want to import these settings? This will overwrite your "
+"current settings."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:419
+msgid "Settings exported successfully!"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:420
+#: includes/admin/settings/class-dinofolio-settings-page.php:488
+msgid "Settings imported successfully!"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:421
+msgid "System info copied to clipboard!"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:422
+msgid "Failed to copy. Please select and copy manually."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:423
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:424
+msgid "Please select a valid JSON file."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:425
+msgid ""
+"You have unsaved changes. Please save your changes before leaving this page."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:437
+#: includes/admin/settings/class-dinofolio-settings-page.php:455
+#: includes/admin/settings/class-dinofolio-settings-page.php:471
+msgid "You do not have sufficient permissions."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:481
+msgid "Invalid JSON format."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:689
+msgid "DinoFolio Portfolio"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:751
+msgid "Portfolio Slug"
+msgstr ""
+
+#. translators: %s: Permalinks settings URL in the WordPress admin.
+#: includes/admin/settings/class-dinofolio-settings-page.php:754
+#, php-format
+msgid ""
+"Define a custom portfolio slug. After saving, refresh permalinks in <a "
+"href=\"%s\" target=\"_blank\">WordPress Settings > Permalinks</a> to apply "
+"changes"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:757
+msgid "Enter your portfolio slug"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:764
+msgid "Portfolio Taxonomy Slug"
+msgstr ""
+
+#. translators: %s: Permalinks settings URL in the WordPress admin.
+#: includes/admin/settings/class-dinofolio-settings-page.php:767
+#, php-format
+msgid ""
+"Define a custom portfolio taxonomy slug. After saving, refresh permalinks in "
+"<a href=\"%s\" target=\"_blank\">WordPress Settings > Permalinks</a> to "
+"apply changes"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:770
+msgid "Enter your portfolio taxonomy slug"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:779
+msgid "Default Portfolio Settings"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:780
+msgid "Configure default settings for portfolio item in metaboxes."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:788
+#: includes/class-dinofolio-portfolio-meta-boxes.php:153
+msgid "Featured Image"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:789
+msgid "Default featured image visibility for new portfolio items."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:791
+#: includes/admin/settings/class-dinofolio-settings-page.php:813
+#: includes/admin/settings/class-dinofolio-settings-page.php:853
+#: includes/class-dinofolio-portfolio-meta-boxes.php:318
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1224
+msgid "On"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:792
+#: includes/admin/settings/class-dinofolio-settings-page.php:814
+#: includes/admin/settings/class-dinofolio-settings-page.php:854
+#: includes/class-dinofolio-portfolio-meta-boxes.php:319
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1226
+msgid "Off"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:800
+#: includes/class-dinofolio-portfolio-meta-boxes.php:157
+msgid "Featured Image Size"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:801
+msgid "Default featured image size when enabled."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:810
+#: includes/admin/settings/class-dinofolio-settings-page.php:833
+#: includes/class-dinofolio-portfolio-meta-boxes.php:103
+#: includes/class-dinofolio-portfolio-meta-boxes.php:167
+#: includes/class-dinofolio-portfolio-meta-boxes.php:645
+#: includes/class-dinofolio-portfolio-meta-boxes.php:702
+msgid "Related Projects"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:811
+msgid "Default related projects visibility for new portfolio items."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:822
+#: includes/class-dinofolio-portfolio-meta-boxes.php:171
+msgid "Related Projects Style"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:823
+msgid "Default related projects style for portfolio items."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:831
+#: includes/class-dinofolio-portfolio-meta-boxes.php:177
+msgid "Related Projects Title"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:832
+msgid "Default related projects heading on single portfolio pages."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:839
+#: includes/class-dinofolio-portfolio-meta-boxes.php:181
+msgid "Number of Related Projects"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:840
+msgid ""
+"Grid: number of related projects to show. Carousel: how many projects are "
+"visible at once (all related projects are loaded and scrollable)."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:850
+msgid "Date Display"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:851
+msgid "Default date visibility for portfolio items."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:862
+msgid "Date Label"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:863
+msgid "Default label used before the date value."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:864
+#: includes/admin/settings/class-dinofolio-settings-page.php:1174
+#: includes/class-dinofolio-portfolio-meta-boxes.php:106
+#: includes/class-dinofolio-portfolio-meta-boxes.php:185
+#: includes/class-dinofolio-portfolio-meta-boxes.php:580
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:386
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:177
+#: templates/single-portfolio-meta.php:103
+msgid "Date"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:870
+#: includes/class-dinofolio-portfolio-meta-boxes.php:193
+msgid "Date of Work"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:871
+msgid "Default date value when not set per portfolio item."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:879
+#: includes/class-dinofolio-portfolio-meta-boxes.php:197
+msgid "External URL"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:880
+msgid "Default external URL for portfolio items."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:887
+msgid "Button Label"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:888
+msgid "Default CTA button label."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:889
+#: includes/class-dinofolio-portfolio-meta-boxes.php:109
+#: includes/class-dinofolio-portfolio-meta-boxes.php:602
+#: includes/class-dinofolio-portfolio-meta-boxes.php:694
+msgid "Launch"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:895
+msgid "Default Attributes"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:896
+msgid "One attribute per line in this format: Label|Value"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:910
+msgid "Widgets"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:911
+msgid ""
+"Enable or disable widgets to show in the Elementor panel. All widgets are "
+"enabled by default."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:919
+#: includes/class-dinofolio-portfolio-meta-boxes.php:136
+msgid "General"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:920
+msgid "Configure basic DinoFolio settings."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:927
+msgid "Taxonomy Archive"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:928
+msgid ""
+"Configure the portfolio category and tag archive template using the same "
+"listing options as the block and Elementor widget."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:935
+msgid "Tools"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:936
+msgid ""
+"Import, export, and manage your DinoFolio settings with powerful backup and "
+"restore tools."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:964
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:406
+msgid "Columns Gap"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:973
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:415
+msgid "Border Radius"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:982
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:424
+msgid "Accent Color"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:989
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:431
+msgid "Button Hover Color"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:996
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:438
+msgid "Button Text Color"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1003
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:445
+msgid "Muted Text Color"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1020
+msgid "Use Plugin Taxonomy Template"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1021
+msgid ""
+"Replace the theme taxonomy archive with the DinoFolio listing template for "
+"portfolio categories and tags."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1028
+#: includes/components/class-dinofolio-component-base.php:91
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:95
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:30
+msgid "Display"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1029
+msgid "Same options as the portfolio listing block and Elementor widget."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1035
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:137
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:98
+msgid "Layout"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1037
+#: includes/admin/settings/class-dinofolio-settings-page.php:1214
+#: includes/class-dinofolio-display.php:1054
+#: includes/class-dinofolio-portfolio-category-icon.php:84
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1042
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1263
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:141
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:102
+msgid "Grid"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1038
+#: includes/class-dinofolio-display.php:1058
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:142
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:103
+msgid "Masonry"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1046
+msgid "Card Style"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1048
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:152
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:115
+msgid "Standard"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1049
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:153
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:116
+msgid "Overlay"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1057
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:170
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:124
+msgid "Columns"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1069
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:183
+msgid "Image Size"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1077
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:191
+msgid "Show Title"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1084
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:198
+msgid "Show Categories"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1091
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:205
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:149
+msgid "Show Excerpt"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1098
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:212
+msgid "Excerpt Character Limit"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1107
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:226
+msgid "Show Read More Button"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1114
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:233
+msgid "Read More Label"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1115
+#: includes/class-dinofolio-display.php:681
+#: includes/class-dinofolio-display.php:729
+#: includes/class-dinofolio-display.php:973
+#: includes/class-dinofolio-display.php:1425
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:59
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:236
+msgid "View Project"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1121
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:244
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:218
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:225
+msgid "Read More Alignment"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1123
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:248
+msgid "Left"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1124
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:249
+msgid "Center"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1125
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:250
+msgid "Right"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1133
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:260
+msgid "Enable Lightbox"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1140
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:283
+msgid "Image Parallax"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1141
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:286
+msgid "Subtle parallax movement on portfolio thumbnails."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1148
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:161
+msgid "Show Pagination"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1155
+#: includes/components/class-dinofolio-component-base.php:92
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:97
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:30
+msgid "Query"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1156
+msgid "Posts are automatically limited to the current category or tag archive."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1162
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:371
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:138
+msgid "Posts To Show"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1171
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:381
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:173
+msgid "Order By"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1173
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:385
+msgid "Default (Menu Order)"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1175
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:387
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:178
+msgid "Title"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1176
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:388
+msgid "Last Modified"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1177
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:389
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:179
+msgid "Random"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1185
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:395
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:187
+msgid "Order"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1187
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:399
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:191
+msgid "Descending"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1188
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:400
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:192
+msgid "Ascending"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1196
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:96
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:148
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:111
+msgid "Style"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1197
+msgid ""
+"Same styling options as the portfolio listing block and Elementor widget."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1218
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1267
+msgid "Carousel"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1244
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1458
+msgid "Full"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1249
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1463
+msgid "Featured 1200 x 900"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1299
+#: includes/admin/settings/class-dinofolio-settings-page.php:1303
+msgid "Export Settings"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1300
+msgid "Download your current settings as a JSON file."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1313
+msgid "Import Settings"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1314
+msgid "Upload a settings file to restore your configuration."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1319
+msgid "Choose File"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1330
+msgid "System Information"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1332
+msgid ""
+"Copy this information when contacting support for faster troubleshooting."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1338
+msgid "Copy System Info"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1444
+msgid "Welcome to DinoFolio!"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1449
+msgid "Turn your projects into a powerful visual story."
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1453
+msgid "v"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1479
+msgid "Settings tabs"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1568
+msgid "Save Changes"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1574
+msgid "Reset to Defaults"
+msgstr ""
+
+#. translators: %1$s: Plugin version number. %2$s: Author name linked to the WPDINO website.
+#: includes/admin/settings/class-dinofolio-settings-page.php:1593
+#, php-format
+msgid "DinoFolio Lite v%1$s by %2$s"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1613
+msgid "WPDINO"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1615
+msgid "Documentation"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1617
+msgid "Support"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1630
+msgid "Follow WPDINO on Facebook"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1631
+msgid "Follow WPDINO on X (Twitter)"
+msgstr ""
+
+#: includes/admin/settings/class-dinofolio-settings-page.php:1632
+msgid "Follow WPDINO on Instagram"
+msgstr ""
+
+#: includes/class-dinofolio-admin-menus.php:45
+msgid "Go to DinoFolio Settings page"
+msgstr ""
+
+#: includes/class-dinofolio-admin-menus.php:46
+#: includes/class-dinofolio-admin-menus.php:72
+msgid "Settings"
+msgstr ""
+
+#: includes/class-dinofolio-admin-menus.php:52
+msgid "Read the documentation"
+msgstr ""
+
+#: includes/class-dinofolio-admin-menus.php:53
+msgid "Docs"
+msgstr ""
+
+#: includes/class-dinofolio-admin-menus.php:66
+msgid "DinoFolio Settings Page"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:100
+msgid "A portfolio type for featuring items in your portfolio."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:104
+msgctxt "portfolio_item"
+msgid "Add New"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:105
+msgid "Add New"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:106
+msgid "Portfolio Items"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:107
+msgctxt ""
+"The post type archive label used in nav menus. Default \"Post Archives\". "
+"Added in 4.4"
+msgid "Portfolio Archives"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:108
+msgid "Portfolio Post Attributes"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:109
+msgid "Edit Portfolio Post"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:110
+msgctxt ""
+"Screen reader text for the filter links heading on the post type listing "
+"screen. Default \"Filter posts list\". Added in 4.4"
+msgid "Filter portfolio items list"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:111
+msgctxt ""
+"Overrides the \"Insert into post\" phrase (used when inserting media into a "
+"post). Added in 4.4"
+msgid "Insert into portfolio item"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:112
+msgctxt ""
+"Screen reader text for the items list heading on the post type listing "
+"screen. Default \"Posts list\". Added in 4.4"
+msgid "Portfolio Items list"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:113
+msgctxt ""
+"Screen reader text for the pagination heading on the post type listing "
+"screen. Default \"Posts list navigation\". Added in 4.4"
+msgid "Portfolio Items list navigation"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:114
+msgid "Portfolio Post published."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:115
+msgid "Portfolio Post published privately."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:116
+msgid "Portfolio Post reverted to draft."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:117
+msgid "Portfolio Post scheduled."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:118
+msgid "Portfolio Post updated."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:119
+msgctxt "Admin Menu text"
+msgid "DinoFolio"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:120
+msgctxt "Post type general name"
+msgid "Portfolio"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:121
+msgctxt "Add New on Toolbar"
+msgid "Portfolio Post"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:122
+msgid "New Portfolio Post"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:123
+msgid "No portfolio posts found."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:124
+msgid "No portfolio posts found in Trash."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:125
+msgid "Parent Portfolio Items:"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:126
+msgid "Search Portfolio Posts"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:127
+msgctxt "Post type singular name"
+msgid "Portfolio Post"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:128
+msgctxt ""
+"Overrides the \"Uploaded to this post\" phrase (used when viewing media "
+"attached to a post). Added in 4.4"
+msgid "Uploaded to this portfolio item"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:129
+msgid "View Portfolio Post"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:130
+msgid "View Portfolio Posts"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:157
+msgid "Categories for portfolio items."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:161
+msgid "Add New Category"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:162
+msgid "Add or remove categories"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:163
+msgid "All Categories"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:164
+msgid "&larr; Back to Categories"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:165
+msgid "Choose from the most used categories"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:166
+msgid "Edit Category"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:167
+msgid "Categories list"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:168
+msgid "Categories list navigation"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:169
+msgctxt "categories"
+msgid "Most Used"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:170
+msgctxt "taxonomy general name"
+msgid "Categories"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:171
+msgid "New Category Name"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:172
+msgid "No categories"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:173
+msgid "No categories found."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:174
+msgid "Parent Category"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:175
+msgid "Parent Category:"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:176
+msgid "Popular Categories"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:177
+msgid "Search Categories"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:178
+msgid "Separate categories with commas"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:179
+msgctxt "taxonomy singular name"
+msgid "Category"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:180
+msgid "Update Category"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:181
+msgid "View Category"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:200
+msgid "Tags for portfolio items."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:204
+msgctxt "taxonomy general name"
+msgid "Tags"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:205
+msgctxt "taxonomy singular name"
+msgid "Tag"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:206
+msgid "Search Tags"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:207
+msgid "Popular Tags"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:208
+msgid "All Tags"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:209
+msgid "Edit Tag"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:210
+msgid "Update Tag"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:211
+msgid "Add New Tag"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:212
+msgid "New Tag Name"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:213
+msgid "Separate tags with commas"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:214
+msgid "Add or remove tags"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:215
+msgid "Choose from the most used tags"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:216
+msgid "No tags found."
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:217
+msgid "No tags"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:218
+msgid "Tags list navigation"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:219
+msgid "Tags list"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:220
+msgid "&larr; Back to Tags"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:246
+#: includes/class-dinofolio-custom-post.php:354
+msgid "Image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:271
+#: includes/class-dinofolio-custom-post.php:312
+msgid "Click to edit featured image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:280
+#: includes/class-dinofolio-custom-post.php:321
+msgid "Change featured image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:281
+#: includes/class-dinofolio-custom-post.php:322
+msgid "Remove featured image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:286
+#: includes/class-dinofolio-custom-post.php:329
+msgid "Click to add featured image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:288
+#: includes/class-dinofolio-custom-post.php:331
+msgid "Add featured image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:356
+msgid "— No Change —"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:357
+msgid "Remove Image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:374
+#: includes/class-dinofolio-custom-post.php:519
+msgid "You do not have permission to perform this action"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:382
+#: includes/class-dinofolio-custom-post.php:524
+msgid "Invalid post ID"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:388
+msgid "Invalid post"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:394
+msgid "Featured image removed"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:400
+msgid "Featured image updated"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:404
+msgid "Failed to set featured image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:450
+msgid "Select Featured Image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:451
+msgid "Set Featured Image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:452
+msgid "Error updating featured image"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:453
+msgid "Are you sure you want to remove the featured image?"
+msgstr ""
+
+#: includes/class-dinofolio-custom-post.php:454
+msgid "Error removing featured image"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:331
+msgid "Loading..."
+msgstr ""
+
+#: includes/class-dinofolio-display.php:332
+msgid "Unable to load more projects. Please try again."
+msgstr ""
+
+#: includes/class-dinofolio-display.php:984
+#: includes/class-dinofolio-display.php:2504
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:69
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:340
+msgid "View All"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:988
+#: includes/class-dinofolio-display.php:1028
+#: includes/class-dinofolio-display.php:2683
+#: includes/class-dinofolio-display.php:2851
+#: includes/class-dinofolio-display.php:2884
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:66
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:306
+msgid "Load More"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:1719
+#: includes/class-dinofolio-display.php:1857
+msgid "Play video in lightbox"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:1736
+msgid "Open in lightbox"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:1743
+msgid "View project"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:1908
+msgid "View image in lightbox"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2023
+#: templates/single-portfolio-meta.php:39
+msgid "Previous image"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2067
+#: templates/single-portfolio-meta.php:55
+msgid "Next image"
+msgstr ""
+
+#. translators: %d: number of portfolio items in this category
+#: includes/class-dinofolio-display.php:2269
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dinofolio-display.php:2311
+msgid "Filter portfolio by category"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2317
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:178
+msgid "All"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2397
+#: includes/class-dinofolio-display.php:2413
+msgid "Previous"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2398
+#: includes/class-dinofolio-display.php:2463
+msgid "Next"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2406
+#: includes/class-dinofolio-display.php:2477
+msgid "Portfolio pagination"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2523
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:477
+msgid "No portfolio items found."
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2541
+#: includes/class-dinofolio-portfolio-category-icon.php:125
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:295
+msgid "None"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2542
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:296
+msgid "Pagination"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2543
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:297
+msgid "Load More (AJAX)"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2706
+msgid "Loading"
+msgstr ""
+
+#: includes/class-dinofolio-display.php:2744
+msgid "No more portfolio items found."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:64
+msgid "Web Design"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:68
+msgid "Branding"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:72
+msgid "Photography"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:76
+msgid "Illustration"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:80
+msgid "3D & Motion"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:88
+msgid "Camera"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:92
+msgid "Layers"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:96
+msgid "Brush"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:100
+msgid "Code"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:104
+msgid "Chart"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:108
+msgid "Globe"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:112
+msgid "Idea"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:307
+#: includes/class-dinofolio-portfolio-category-icon.php:310
+msgid "Category Icon"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:325
+msgid ""
+"Choose a preset icon or upload a custom image. Select None to hide the "
+"category icon on portfolio listings."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:327
+msgid "Preset category icons"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:345
+msgid "Upload Custom Icon"
+msgstr ""
+
+#. translators: %s: SVG Support plugin URL on WordPress.org.
+#: includes/class-dinofolio-portfolio-category-icon.php:351
+#, php-format
+msgid ""
+"SVG files require upload support in WordPress. Install a plugin such as <a "
+"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">SVG Support</a> "
+"before uploading SVG icons."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:488
+msgid "Select Category Icon"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-category-icon.php:489
+msgid "Use this icon"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:72
+msgid "Portfolio Meta"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:81
+msgid "Portfolio Gallery"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:135
+msgid "Portfolio item settings"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:137
+msgid "Video"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:189
+msgid "Label of Date"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:201
+msgid "Label of Button"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:205
+msgid "Attributes"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:214
+#: includes/class-dinofolio-portfolio-meta-boxes.php:864
+msgid "Label"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:215
+#: includes/class-dinofolio-portfolio-meta-boxes.php:865
+msgid "Value"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:220
+msgid "Add More"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:253
+msgid "Video in Lightbox"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:254
+msgid ""
+"Opens the selected video in the listing lightbox instead of the featured "
+"image. Requires the listing lightbox option to be enabled. You can also use "
+"the video thumbnail as the portfolio featured image."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:258
+msgid "Enable Video in Lightbox"
+msgstr ""
+
+#. translators: %d: media attachment ID.
+#: includes/class-dinofolio-portfolio-meta-boxes.php:305
+#, php-format
+msgid "Attachment #%d"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:341
+msgid "Video Type"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:344
+msgid "MP4 file"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:345
+msgid "YouTube"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:346
+msgid "Vimeo"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:351
+msgid "Video URL"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:354
+msgid "Paste a public YouTube or Vimeo URL."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:358
+#: includes/class-dinofolio-portfolio-meta-boxes.php:845
+msgid "Use as Featured Image"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:365
+msgid "MP4 File"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:370
+msgid "Select MP4"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:373
+msgid "Upload or choose an MP4 video from the Media Library."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:395
+msgid "Gallery Display"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:410
+msgid "Upload multiple images and drag them to reorder."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:420
+#: includes/class-dinofolio-portfolio-meta-boxes.php:861
+msgid "Drag to reorder"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:422
+#: includes/class-dinofolio-portfolio-meta-boxes.php:860
+msgid "Remove image"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:428
+#: includes/class-dinofolio-portfolio-meta-boxes.php:857
+msgid "Add Images"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:846
+msgid "This is the Featured Image"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:847
+msgid "Unable to set featured image from video."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:858
+msgid "Select Gallery Images"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:859
+msgid "Add to Gallery"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:862
+msgid "Select MP4 Video"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:863
+msgid "Use Video"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1043
+msgid "Slider"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-meta-boxes.php:1225
+msgid "Default"
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-video-admin.php:41
+msgid "Invalid security token."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-video-admin.php:47
+msgid "You are not allowed to edit this item."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-video-admin.php:69
+msgid "Unable to fetch a thumbnail for this video URL."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-video-admin.php:82
+msgid "You are not allowed to upload files."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-video-admin.php:89
+msgid "Unable to save the video thumbnail."
+msgstr ""
+
+#: includes/class-dinofolio-portfolio-video-admin.php:95
+msgid "Thumbnail saved, but featured image could not be updated."
+msgstr ""
+
+#: includes/class-dinofolio-rest-api.php:114
+#: includes/class-dinofolio-util.php:1125
+msgid "Full Size"
+msgstr ""
+
+#: includes/class-dinofolio-rest-api.php:199
+msgid "Number of posts to retrieve."
+msgstr ""
+
+#: includes/class-dinofolio-rest-api.php:206
+msgid "Sort posts by field."
+msgstr ""
+
+#: includes/class-dinofolio-rest-api.php:212
+msgid "Order sort attribute ascending or descending."
+msgstr ""
+
+#: includes/class-dinofolio-rest-api.php:218
+msgid "Limit result set to posts assigned to specific categories."
+msgstr ""
+
+#: includes/class-dinofolio-util.php:120 includes/class-dinofolio-util.php:201
+msgid "Yes"
+msgstr ""
+
+#: includes/class-dinofolio-util.php:121
+msgid "No"
+msgstr ""
+
+#. translators: 1: minimum allowed value, 2: maximum allowed value
+#: includes/class-dinofolio-util.php:313
+#, php-format
+msgid "Allowed range: %1$d–%2$d."
+msgstr ""
+
+#. translators: %d: minimum allowed value
+#: includes/class-dinofolio-util.php:320
+#, php-format
+msgid "Minimum: %d."
+msgstr ""
+
+#. translators: %d: maximum allowed value
+#: includes/class-dinofolio-util.php:326
+#, php-format
+msgid "Maximum: %d."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:32
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:43
+#: includes/integrations/elementor/class-dinofolio-elementor-widget-base.php:90
+msgid "Portfolio Listing"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:41
+msgid ""
+"Display a filterable portfolio grid or masonry gallery with standard or "
+"overlay cards."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:159
+msgid "Color Scheme"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:163
+msgid "Light"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:164
+msgid "Dark"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:173
+msgid "Only 2, 3, or 4 columns are supported in this listing."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:215
+msgid "Maximum number of characters shown in the excerpt."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:267
+msgid "Show Category Filter"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:270
+msgid "Display a filter bar above the listing."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:275
+msgid "Show Category Counts"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:278
+msgid "Show the number of projects in each filter tab."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:291
+msgid "Pagination Type"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:303
+msgid "Load More Label"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:314
+msgid "Load More Trigger"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:317
+msgid ""
+"Load items when the button is clicked or automatically when the loader "
+"enters the viewport."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:319
+msgid "On Button Click"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:320
+msgid "When In Viewport"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:330
+msgid "Show View All Button"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:337
+msgid "View All Label"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:344
+msgid "View All Link"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:351
+msgid "Categories"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:356
+msgid "Limit results to selected categories. Leave empty to show all."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:361
+msgid "Tags"
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:366
+msgid "Limit results to selected tags. Leave empty to show all."
+msgstr ""
+
+#: includes/components/items/portfolio/class-dinofolio-portfolio-component.php:374
+msgid "Number of portfolio items displayed per page."
+msgstr ""
+
+#: includes/elementor/class-dinofolio-elementor-widgets.php:146
+#: includes/integrations/class-dinofolio-elementor-integration.php:86
+msgid "WPDINO - DinoFolio"
+msgstr ""
+
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:91
+msgid "Content"
+msgstr ""
+
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:151
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:163
+msgid "Show"
+msgstr ""
+
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:152
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:164
+msgid "Hide"
+msgstr ""
+
+#: includes/elementor/widgets/portfolio-listing/portfolio-listing.php:217
+#: templates/archive-wpdino_portfolio.php:50
+#: templates/taxonomy-portfolio-category.php:43
+msgid "Portfolio display module is not available."
+msgstr ""
+
+#: includes/integrations/class-dinofolio-gutenberg-integration.php:74
+#: includes/integrations/wpbakery/class-dinofolio-wpbakery-module-base.php:59
+msgid "DinoFolio"
+msgstr ""
+
+#: includes/integrations/elementor/class-dinofolio-elementor-widget-base.php:258
+msgid "DinoFolio component is not available."
+msgstr ""
+
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:24
+msgid "Align left"
+msgstr ""
+
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:25
+msgid "Align center"
+msgstr ""
+
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:26
+msgid "Align right"
+msgstr ""
+
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:187
+msgid "Multiple selections allowed. Choose All to show every item."
+msgstr ""
+
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:365
+msgid "Hex color, e.g. #1a8960"
+msgstr ""
+
+#: includes/integrations/gutenberg/blocks/portfolio/block.js:483
+msgid "Unable to load portfolio preview. Try refreshing the editor."
+msgstr ""
+
+#: templates/single-portfolio-meta.php:98
+msgid "Project Details"
+msgstr ""
+
+#: templates/single-portfolio-meta.php:153
+msgid "Previous projects"
+msgstr ""
+
+#: templates/single-portfolio-meta.php:165
+msgid "Next projects"
+msgstr ""
