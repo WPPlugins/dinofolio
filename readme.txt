@@ -5,7 +5,7 @@ Tags: portfolio, gutenberg, elementor, gallery, showcase
 Requires at least: 6.6
 Tested up to: 7.0
 Requires PHP: 7.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,7 @@ After activation, you can add portfolio items, organize them with categories and
 * **Query Controls** - Filter by portfolio category or tag, set item count, and control sort order
 * **Display Options** - Toggle title, categories, excerpt, read more button, pagination, and view-all link
 * **Image Lightbox** - Optional lightbox on thumbnails with zoom icon on hover
+* **Video Lightbox** - Play YouTube, Vimeo, or self-hosted MP4 videos from portfolio listing thumbnails
 * **Category Filter Bar** - Optional front-end filter tabs by portfolio category
 * **Single Portfolio Templates** - Rich single-project meta (attributes, social links, related projects) with theme override support
 * **Admin Settings** - Global defaults for layout, columns, image size, lightbox, permalinks, and more
@@ -104,14 +105,19 @@ Support and documentation are available at [wpdino.com](https://www.wpdino.com).
 
 == Screenshots ==
 
-1. Portfolio grid layout on the front end
-2. Portfolio Listing block in the Gutenberg editor
-3. Display and Query settings in the block sidebar
-4. Elementor Portfolio Listing widget controls
-5. DinoFolio admin settings page
-6. Single portfolio project page with meta and related items
+1. Portfolio Masony layout on the front end
+2. Portfolio Grid layout with dark overlay style
+3. Display video in lightbox
+4. Porfolio with Ajax add more button
+5. Single portfolio page with meta and related items
 
 == Changelog ==
+
+= 1.0.1 =
+* Added video lightbox support on portfolio listings for YouTube, Vimeo, and self-hosted MP4 videos
+* Added play icon indicator on listing thumbnails when a video lightbox is enabled
+* Added video play action on overlay-style listing cards when lightbox video is configured
+* Added gallery image carousel on listing cards for gallery-format portfolio items
 
 = 1.0.0 =
 * Initial release on WordPress.org
@@ -129,6 +135,9 @@ Support and documentation are available at [wpdino.com](https://www.wpdino.com).
 * Translation-ready with `languages/dinofolio.pot`
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Play portfolio videos in listing lightboxes with support for YouTube, Vimeo, and MP4, plus gallery carousel support on listing cards.
 
 = 1.0.0 =
 Initial release of DinoFolio. Install to create portfolio items and display them with the block editor, Elementor, WPBakery, or shortcodes.

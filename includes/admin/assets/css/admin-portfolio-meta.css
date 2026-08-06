@@ -8,8 +8,7 @@
 	display: inline-flex;
 	flex-wrap: wrap;
 	gap: 0;
-	border: 1px solid #d6e1dc;
-	border-radius: 8px;
+	border-radius: 2px;
 	overflow: hidden;
 	width: fit-content;
 }
@@ -18,8 +17,7 @@
 	margin: 0;
 	padding: 10px 18px;
 	border: 0;
-	border-right: 1px solid #d6e1dc;
-	background: #f4f8f6;
+	background: #f0f0f0;
 	color: #1f2933;
 	font-size: 13px;
 	font-weight: 600;
@@ -34,10 +32,8 @@
 
 .wpdino-portfolio-meta-tabs__tab:hover,
 .wpdino-portfolio-meta-tabs__tab:focus {
-	background: #e9f6f0;
-	color: #14694a;
+	background: #e7e5e5;
 	outline: none;
-	box-shadow: inset 0 0 0 1px #1a8960;
 }
 
 .wpdino-portfolio-meta-tabs__tab.is-active {
@@ -110,7 +106,7 @@
 
 .wpdino-portfolio-meta-table {
 	border: 1px solid #d6e1dc;
-	border-radius: 8px;
+	border-radius: 2px;
 	background: #fff;
 }
 
@@ -160,10 +156,9 @@
 	padding: 0 8px;
 	font-size: 13px;
 	font-weight: 600;
-	color: #14694a;
-	background: #e9f6f0;
-	border: 1px solid #c5e6d8;
-	border-radius: 6px;
+	color: #23282d;
+	background: #f0f0f0;
+	border-radius: 2px;
 }
 
 .wpdino-portfolio-meta-table input[type="text"],
@@ -172,7 +167,7 @@
 .wpdino-portfolio-meta-table input[type="range"],
 .wpdino-portfolio-meta-table select {
 	border-color: #c8d5cf;
-	border-radius: 6px;
+	border-radius: 2px;
 }
 
 .wpdino-portfolio-meta-table input[type="text"]:focus,
@@ -188,8 +183,7 @@
 	flex-wrap: nowrap;
 	gap: 0;
 	overflow: hidden;
-	border: 1px solid #d5e2dc;
-	border-radius: 8px;
+	border-radius: 2px;
 }
 
 .wpdino-toggle-group label {
@@ -200,8 +194,8 @@
 	margin: 0;
 	padding: 8px 14px;
 	font-weight: 500;
-	background: #f4f8f6;
-	border-right: 1px solid #d5e2dc;
+	background: #f0f0f0;
+	border-right: 1px solid #dfdcdc;
 	cursor: pointer;
 	transition: background-color 0.2s ease, color 0.2s ease;
 	user-select: none;
@@ -212,13 +206,13 @@
 }
 
 .wpdino-toggle-group label:first-child {
-	border-top-left-radius: 8px;
-	border-bottom-left-radius: 8px;
+	border-top-left-radius: 2px;
+	border-bottom-left-radius: 2px;
 }
 
 .wpdino-toggle-group label:last-child {
-	border-top-right-radius: 8px;
-	border-bottom-right-radius: 8px;
+	border-top-right-radius: 2px;
+	border-bottom-right-radius: 2px;
 }
 
 .wpdino-toggle-group input[type="radio"] {
@@ -237,7 +231,7 @@
 }
 
 .wpdino-toggle-group label:hover {
-	background: #e9f6f0;
+	background: #e7e5e5;
 }
 
 .wpdino-toggle-group label.is-checked {
@@ -258,7 +252,7 @@
 	padding: 8px;
 	background: #f9fbfa;
 	border: 1px solid #e1ebe6;
-	border-radius: 6px;
+	border-radius: 2px;
 }
 
 .wpdino-attr-row input[type="text"] {
@@ -310,7 +304,7 @@
 	text-align: center;
 	background: #fff;
 	border: 1px solid #d6e1dc;
-	border-radius: 8px;
+	border-radius: 2px;
 	cursor: pointer;
 	transition: all 0.2s ease;
 }
@@ -318,7 +312,6 @@
 .wpdino-image-select-option:hover {
 	border-color: #1a8960;
 	box-shadow: 0 2px 8px rgba(26, 137, 96, 0.15);
-	transform: translateY(-1px);
 }
 
 .wpdino-image-select-option input[type="radio"] {
@@ -334,7 +327,7 @@
 	height: 80px;
 	object-fit: cover;
 	border: 1px solid #eef3f1;
-	border-radius: 6px;
+	border-radius: 2px;
 }
 
 .wpdino-image-select-group--compact .wpdino-image-select-option img {
@@ -378,6 +371,51 @@
 	border-color: #1a8960;
 }
 
+.wpdino-date-field {
+	position: relative;
+	display: inline-block;
+	width: 100%;
+	max-width: 25em;
+}
+
+.wpdino-date-field .regular-text,
+.wpdino-date-field .wpdino-date-picker {
+	width: 100%;
+	padding-right: 40px;
+}
+
+.wpdino-date-picker-trigger {
+	position: absolute;
+	right: 6px;
+	top: 50%;
+	transform: translateY(-50%);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	padding: 0;
+	border: 0;
+	border-radius: 2px;
+	background: transparent;
+	color: #666;
+	cursor: pointer;
+}
+
+.wpdino-date-picker-trigger:hover,
+.wpdino-date-picker-trigger:focus {
+	color: #1a8960;
+	background: rgba(26, 137, 96, 0.1);
+	outline: none;
+	box-shadow: 0 0 0 2px rgba(26, 137, 96, 0.2);
+}
+
+.wpdino-date-picker-trigger .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}
+
 #ui-datepicker-div {
 	z-index: 100000 !important;
 	display: none;
@@ -385,7 +423,7 @@
 	padding: 8px;
 	background: #fff;
 	border: 1px solid #c3d7cf;
-	border-radius: 6px;
+	border-radius: 2px;
 	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
 }
@@ -404,7 +442,7 @@
 	color: #fff;
 	background: #1a8960;
 	border: 1px solid #14694a;
-	border-radius: 4px;
+	border-radius: 2px;
 }
 
 .ui-datepicker .ui-datepicker-title {
@@ -426,7 +464,7 @@
 	color: #1d2327;
 	background-color: #fff;
 	border-color: #8c8f94;
-	border-radius: 3px;
+	border-radius: 2px;
 }
 
 .ui-datepicker .ui-datepicker-prev,
@@ -496,7 +534,7 @@
 	font-size: 13px;
 	line-height: 1.3;
 	text-decoration: none;
-	border-radius: 3px;
+	border-radius: 2px;
 }
 
 .ui-datepicker td a {
@@ -596,10 +634,10 @@
 	padding: 0 8px;
 	font-size: 13px;
 	font-weight: 600;
-	color: #14694a;
-	background: #e9f6f0;
-	border: 1px solid #c5e6d8;
-	border-radius: 6px;
+	color: #23282d;
+	background: #f0f0f0;
+	border: 0;
+	border-radius: 2px;
 	flex-shrink: 0;
 }
 
@@ -610,8 +648,8 @@
 	max-width: 100%;
 	flex: 0 0 auto;
 	justify-self: start;
-	border: 1px solid #e0e0e0;
-	border-radius: 8px;
+	border: 0;
+	border-radius: 2px;
 	overflow: hidden;
 	background: #f8f9fa;
 	box-shadow: none;
@@ -623,8 +661,7 @@
 	min-width: 1.5rem;
 	justify-content: center;
 	padding: 8px 16px;
-	background: #f8f9fa;
-	border-right: 1px solid #e0e0e0;
+	background: #f0f0f0;
 	color: #23282d;
 }
 
@@ -635,7 +672,7 @@
 
 .wpdino-settings-wrap .wpdino-field-group--toggle .wpdino-toggle-group label:hover,
 .wpdino-settings-wrap .wpdino-field-group:has([name*="portfolio_meta_default_"]) .wpdino-toggle-group label:hover {
-	background: #f0f0f0;
+	background: #e7e5e5;
 	color: #23282d;
 }
 
@@ -667,8 +704,7 @@
 	flex-wrap: nowrap;
 	gap: 0;
 	overflow: hidden;
-	border: 1px solid #c8d5cf;
-	border-radius: 6px;
+	border-radius: 2px;
 	background: #fff;
 }
 
@@ -676,14 +712,12 @@
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	min-width: 96px;
 	margin: 0;
-	padding: 8px 14px;
+	padding: 10px 18px;
 	font-size: 13px;
-	font-weight: 500;
+	font-weight: 600;
 	color: #374151;
-	background: #fff;
-	border-right: 1px solid #c8d5cf;
+	background: #f0f0f0;
 	cursor: pointer;
 	transition: background 0.15s ease, color 0.15s ease;
 }
@@ -693,8 +727,7 @@
 }
 
 .wpdino-gallery-metabox .wpdino-format-group label:hover {
-	background: #f0f7f4;
-	color: #14694a;
+	background: #e7e5e5;
 }
 
 .wpdino-gallery-metabox .wpdino-format-group label.is-checked {
@@ -728,7 +761,7 @@
 	height: 96px;
 	margin: 0;
 	border: 1px solid #c8d5cf;
-	border-radius: 8px;
+	border-radius: 2px;
 	overflow: hidden;
 	background: #f8fbfa;
 	cursor: grab;
@@ -802,6 +835,6 @@
 	width: 96px;
 	height: 96px;
 	border: 2px dashed #1a8960;
-	border-radius: 8px;
+	border-radius: 2px;
 	background: #e9f6f0;
 }
